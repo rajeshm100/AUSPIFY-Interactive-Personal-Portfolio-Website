@@ -1,205 +1,163 @@
-<!-- index.html -->
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Rajesh's frontend development portfolio."
-    />
-    <title>Rajesh | Frontend Developer</title>
-    <link rel="stylesheet" href="style.css" />
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="container nav-bar">
-        <a class="logo" href="#home">Rajesh<span>.</span></a>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rajesh's frontend development portfolio.">
+  <title>Rajesh | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="#home">Rajesh<span>.</span></a>
 
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="navigation"
-          aria-label="Toggle navigation"
-        >
-          <span></span><span></span><span></span>
-        </button>
+      <button class="menu-toggle" type="button" aria-expanded="false"
+        aria-controls="navigation" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
 
-        <nav id="navigation" class="navigation" aria-label="Main navigation">
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact" class="nav-contact">Contact</a>
-        </nav>
+      <nav id="navigation" class="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">Hello, I'm Rajesh</p>
+        <h1>Building friendly experiences for the web.</h1>
+        <p class="hero-text">
+          I'm a beginner frontend developer learning to turn ideas into
+          clean, responsive websites.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#projects">View my projects</a>
+          <a class="button button-outline" href="#contact">Get in touch</a>
+        </div>
       </div>
-    </header>
+    </section>
 
-    <main>
-      <section id="home" class="hero">
-        <div class="container hero-content">
-          <p class="eyebrow">Hello, I'm Rajesh</p>
-          <h1>Building friendly experiences for the web.</h1>
-          <p class="hero-text">
-            I'm a beginner frontend developer learning to turn ideas into clean,
-            responsive websites.
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">A little about me</p>
+          <h2>Learning, creating, and improving.</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            I'm Rajesh, a frontend development intern at AUSPIFY Technologies.
+            I enjoy building accessible, responsive pages and exploring how
+            design and code work together.
           </p>
-          <div class="hero-actions">
-            <a class="button" href="#projects">View my projects</a>
-            <a class="button button-outline" href="#contact">Get in touch</a>
-          </div>
-        </div>
-      </section>
-
-      <section id="about" class="section">
-        <div class="container about-grid">
-          <div>
-            <p class="eyebrow">A little about me</p>
-            <h2>Learning, creating, and improving.</h2>
-          </div>
-          <div class="about-copy">
-            <p>
-              I'm Rajesh, a frontend development intern at AUSPIFY Technologies.
-              I enjoy building accessible, responsive pages and exploring how
-              design and code work together.
-            </p>
-            <p>
-              I'm developing my skills in WordPress, HTML, CSS, and JavaScript
-              through hands-on projects and everyday practice.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section id="skills" class="section section-soft">
-        <div class="container">
-          <p class="eyebrow">What I do</p>
-          <h2>Skills &amp; achievements</h2>
-          <p class="section-intro">
-            The tools I use and the progress I'm making.
+          <p>
+            I'm developing my skills in WordPress, HTML, CSS, and JavaScript
+            through hands-on projects and everyday practice.
           </p>
-
-          <div class="skills-grid">
-            <article class="card">
-              <h3>Core skills</h3>
-              <div class="tags">
-                <span>HTML</span><span>CSS</span> <span>JavaScript</span
-                ><span>WordPress</span>
-              </div>
-              <p>
-                Creating responsive layouts and adding practical interactions.
-              </p>
-            </article>
-            <article class="card">
-              <h3>Learning milestones</h3>
-              <ul class="achievement-list">
-                <li>
-                  Building frontend projects during my AUSPIFY Technologies
-                  internship.
-                </li>
-                <li>
-                  Practicing responsive design for phones, tablets, and
-                  desktops.
-                </li>
-                <li>Exploring reusable layouts and accessible HTML.</li>
-              </ul>
-            </article>
-          </div>
         </div>
-      </section>
-
-      <section id="projects" class="section">
-        <div class="container">
-          <p class="eyebrow">Selected work</p>
-          <h2>Projects</h2>
-          <p class="section-intro">
-            Sample projects that represent the kind of work I'm learning to
-            build.
-          </p>
-
-          <div class="project-grid">
-            <article class="card project-card">
-              <div class="project-icon" aria-hidden="true">01</div>
-              <h3>Local Café Website</h3>
-              <p>
-                A responsive café landing page with a menu and opening hours.
-              </p>
-              <div class="tags"><span>HTML</span><span>CSS</span></div>
-            </article>
-            <article class="card project-card">
-              <div class="project-icon" aria-hidden="true">02</div>
-              <h3>Daily Task List</h3>
-              <p>
-                A simple interface for adding and completing everyday tasks.
-              </p>
-              <div class="tags">
-                <span>HTML</span><span>CSS</span><span>JavaScript</span>
-              </div>
-            </article>
-            <article class="card project-card">
-              <div class="project-icon" aria-hidden="true">03</div>
-              <h3>Small Business Site</h3>
-              <p>
-                A sample WordPress website for showcasing services and contact
-                details.
-              </p>
-              <div class="tags"><span>WordPress</span><span>CSS</span></div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section section-soft">
-        <div class="container contact-grid">
-          <div>
-            <p class="eyebrow">Say hello</p>
-            <h2>Let's connect.</h2>
-            <p>Have a project idea or feedback? Leave a message below.</p>
-            <p class="form-note">
-              This demo validates your message but does not send it.
-            </p>
-          </div>
-
-          <form id="contact-form" class="card contact-form" novalidate>
-            <label for="name">Name</label>
-            <input
-              id="name"
-              name="name"
-              type="text"
-              autocomplete="name"
-              required
-            />
-
-            <label for="email">Email</label>
-            <input
-              id="email"
-              name="email"
-              type="email"
-              autocomplete="email"
-              required
-            />
-
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-
-            <button class="button" type="submit">Submit message</button>
-            <p
-              id="form-feedback"
-              class="form-feedback"
-              role="status"
-              aria-live="polite"
-            ></p>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="container footer-content">
-        <p>&copy; <span id="year"></span> Rajesh. Built with care.</p>
-        <a href="#home">Back to top &uarr;</a>
       </div>
-    </footer>
-  </body>
+    </section>
+
+    <section id="skills" class="section section-soft">
+      <div class="container">
+        <p class="eyebrow">What I do</p>
+        <h2>Skills &amp; achievements</h2>
+        <p class="section-intro">The tools I use and the progress I'm making.</p>
+
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Core skills</h3>
+            <div class="tags">
+              <span>HTML</span><span>CSS</span>
+              <span>JavaScript</span><span>WordPress</span>
+            </div>
+            <p>Creating responsive layouts and adding practical interactions.</p>
+          </article>
+
+          <article class="card">
+            <h3>Learning milestones</h3>
+            <ul class="achievement-list">
+              <li>Building frontend projects during my AUSPIFY Technologies internship.</li>
+              <li>Practicing responsive design for phones, tablets, and desktops.</li>
+              <li>Exploring reusable layouts and accessible HTML.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects</h2>
+        <p class="section-intro">
+          Sample projects that represent the kind of work I'm learning to build.
+        </p>
+
+        <div class="project-grid">
+          <article class="card project-card">
+            <div class="project-icon" aria-hidden="true">01</div>
+            <h3>Local Café Website</h3>
+            <p>A responsive café landing page with a menu and opening hours.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span></div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-icon" aria-hidden="true">02</div>
+            <h3>Daily Task List</h3>
+            <p>A simple interface for adding and completing everyday tasks.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-icon" aria-hidden="true">03</div>
+            <h3>Small Business Site</h3>
+            <p>A sample WordPress website for showcasing services and contact details.</p>
+            <div class="tags"><span>WordPress</span><span>CSS</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-soft">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Say hello</p>
+          <h2>Let's connect.</h2>
+          <p>Have a project idea or feedback? Leave a message below.</p>
+          <p class="form-note">This demo validates your message but does not send it.</p>
+        </div>
+
+        <form id="contact-form" class="card contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="button" type="submit">Submit message</button>
+          <p id="form-feedback" class="form-feedback" role="status"
+            aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Rajesh. Built with care.</p>
+    </div>
+  </footer>
+
+  <a href="#home" class="back-to-top" hidden>Back to top &uarr;</a>
+</body>
 </html>

@@ -12,7 +12,6 @@ menuButton.addEventListener("click", () => {
   menuButton.setAttribute("aria-expanded", String(isOpen));
 });
 
-// Close the menu after selecting a link or pressing Escape.
 navigation.addEventListener("click", (event) => {
   if (event.target.closest("a")) closeMenu();
 });
@@ -24,7 +23,7 @@ document.addEventListener("keydown", (event) => {
   }
 });
 
-// Validate the contact form and show clear feedback.
+// Validate the contact form and show feedback.
 const form = document.querySelector("#contact-form");
 const feedback = document.querySelector("#form-feedback");
 
@@ -37,7 +36,8 @@ form.addEventListener("submit", (event) => {
 
   if (!name.value.trim() || !email.validity.valid || !message.value.trim()) {
     feedback.className = "form-feedback error";
-    feedback.textContent = "Please enter your name, a valid email, and a message.";
+    feedback.textContent =
+      "Please enter your name, a valid email, and a message.";
 
     if (!name.value.trim()) name.focus();
     else if (!email.validity.valid) email.focus();
@@ -46,9 +46,51 @@ form.addEventListener("submit", (event) => {
   }
 
   feedback.className = "form-feedback success";
-  feedback.textContent = "Your message looks good! This demo does not send messages.";
+  feedback.textContent =
+    "Your message looks good! This demo does not send messages.";
   form.reset();
 });
+
+// Show the floating link after scrolling down.
+const backToTop = document.querySelector(".back-to-top");
+
+function updateBackToTop() {
+  backToTop.hidden = window.scrollY < 300;
+}
+
+// Highlight the section currently near the top of the screen.
+const navLinks = document.querySelectorAll(".navigation a");
+const sections = document.querySelectorAll("main section[id]");
+
+function updateActiveLink() {
+  let currentSection = "home";
+
+  sections.forEach((section) => {
+    if (section.getBoundingClientRect().top <= 120) {
+      currentSection = section.id;
+    }
+  });
+
+  const atBottom =
+    window.scrollY + window.innerHeight >=
+    document.documentElement.scrollHeight - 2;
+
+  if (atBottom && window.scrollY > 0) currentSection = "contact";
+
+  navLinks.forEach((link) => {
+    if (link.getAttribute("href") === `#${currentSection}`) {
+      link.setAttribute("aria-current", "location");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
+}
+
+window.addEventListener("scroll", updateBackToTop);
+window.addEventListener("scroll", updateActiveLink);
+window.addEventListener("resize", updateActiveLink);
+updateBackToTop();
+updateActiveLink();
 
 // Keep the footer year current.
 document.querySelector("#year").textContent = new Date().getFullYear();
