@@ -263,16 +263,62 @@ h3 {
   box-shadow: 0 12px 28px rgba(24, 36, 58, 0.1);
 }
 
-.project-icon {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
+.project-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
   margin-bottom: 1.5rem;
-  border-radius: 12px;
-  background: #edf0ff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--soft);
+}
+
+.project-image-link {
+  display: block;
+  border-radius: 10px;
+}
+
+.project-image-link .project-image {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.project-image-link:hover .project-image {
+  transform: scale(1.02);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.project-image-link:focus-visible {
+  outline: 3px solid var(--accent-dark, #2563eb);
+  outline-offset: 4px;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.project-links a {
   color: var(--accent-dark);
-  font-weight: 800;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.project-links a:hover {
+  color: var(--ink);
 }
 
 .contact-form {
@@ -419,5 +465,13 @@ h3 {
   *::after {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .project-image-link .project-image {
+    transition: none;
+  }
+
+  .project-image-link:hover .project-image {
+    transform: none;
   }
 }

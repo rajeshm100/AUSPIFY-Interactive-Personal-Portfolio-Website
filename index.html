@@ -1,163 +1,437 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Rajesh's frontend development portfolio.">
-  <title>Rajesh | Frontend Developer</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <div class="container nav-bar">
-      <a class="logo" href="#home">Rajesh<span>.</span></a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Rajesh's frontend development portfolio."
+    />
+    <title>Rajesh | Frontend Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-bar">
+        <a class="logo" href="#home">Rajesh<span>.</span></a>
 
-      <button class="menu-toggle" type="button" aria-expanded="false"
-        aria-controls="navigation" aria-label="Toggle navigation">
-        <span></span><span></span><span></span>
-      </button>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navigation"
+          aria-label="Toggle navigation"
+        >
+          <span></span><span></span><span></span>
+        </button>
 
-      <nav id="navigation" class="navigation" aria-label="Main navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section id="home" class="hero">
-      <div class="container hero-content">
-        <p class="eyebrow">Hello, I'm Rajesh</p>
-        <h1>Building friendly experiences for the web.</h1>
-        <p class="hero-text">
-          I'm a beginner frontend developer learning to turn ideas into
-          clean, responsive websites.
-        </p>
-        <div class="hero-actions">
-          <a class="button" href="#projects">View my projects</a>
-          <a class="button button-outline" href="#contact">Get in touch</a>
-        </div>
+        <nav id="navigation" class="navigation" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
       </div>
-    </section>
+    </header>
 
-    <section id="about" class="section">
-      <div class="container about-grid">
-        <div>
-          <p class="eyebrow">A little about me</p>
-          <h2>Learning, creating, and improving.</h2>
-        </div>
-        <div class="about-copy">
-          <p>
-            I'm Rajesh, a frontend development intern at AUSPIFY Technologies.
-            I enjoy building accessible, responsive pages and exploring how
-            design and code work together.
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-content">
+          <p class="eyebrow">Hello, I'm Rajesh</p>
+          <h1>Building friendly experiences for the web.</h1>
+          <p class="hero-text">
+            I'm a beginner frontend developer learning to turn ideas into clean,
+            responsive websites.
           </p>
-          <p>
-            I'm developing my skills in WordPress, HTML, CSS, and JavaScript
-            through hands-on projects and everyday practice.
+          <div class="hero-actions">
+            <a class="button" href="#projects">View my projects</a>
+            <a class="button button-outline" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">A little about me</p>
+            <h2>Learning, creating, and improving.</h2>
+          </div>
+          <div class="about-copy">
+            <p>
+              I'm Rajesh, a frontend development intern at VELoop rewards,
+              Swynex Technologies and AUSPIFY Technologies. I enjoy building
+              accessible, responsive pages and exploring how design and code
+              work together.
+            </p>
+            <p>
+              I'm developing my skills in WordPress, HTML, CSS, and JavaScript
+              through hands-on projects and everyday practice.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section-soft">
+        <div class="container">
+          <p class="eyebrow">What I do</p>
+          <h2>Skills &amp; achievements</h2>
+          <p class="section-intro">
+            The tools I use and the progress I'm making.
           </p>
-        </div>
-      </div>
-    </section>
 
-    <section id="skills" class="section section-soft">
+          <div class="skills-grid">
+            <article class="card">
+              <h3>Core skills</h3>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span> <span>JavaScript</span
+                ><span>WordPress</span>
+              </div>
+              <p>
+                Creating responsive layouts and adding practical interactions.
+              </p>
+            </article>
+
+            <article class="card">
+              <h3>Learning milestones</h3>
+              <ul class="achievement-list">
+                <li>
+                  Building frontend projects during my VELoop rewards, Swynex
+                  Technologies and AUSPIFY Technologies internships.
+                </li>
+                <li>
+                  Practicing responsive design for phones, tablets, and
+                  desktops.
+                </li>
+                <li>Exploring reusable layouts and accessible HTML.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <p class="eyebrow">Selected work</p>
+          <h2>Projects</h2>
+          <p class="section-intro">
+            Frontend and WordPress projects I've designed and built.
+          </p>
+
+          <div class="project-grid">
+            <article class="card project-card">
+              <!-- 01: The Level-Up Dashboard Redesign -->
+
+              <a
+                class="project-image-link"
+                href="https://veloop-rewards-new.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open The Level-Up Dashboard Redesign live demo (opens in a new tab)"
+              >
+                <img
+                  class="project-image"
+                  src="images/level-up-dashboard.jpg"
+                  alt="Level-Up gaming rewards dashboard"
+                  loading="lazy"
+                />
+              </a>
+
+              <h3>The Level-Up Dashboard Redesign</h3>
+              <p>
+                A gaming rewards dashboard designed and built during my frontend
+                development work with VELoop Rewards.
+              </p>
+              <div class="tags">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                <span>Bootstrap</span><span>React.js</span>
+              </div>
+              <div class="project-links">
+                <a href="https://veloop-rewards-new.vercel.app">Live demo</a>
+                <a href="https://github.com/rajeshm100/VELOOP-REWARDS-NEW"
+                  >GitHub</a
+                >
+                <a href="https://lnkd.in/p/dhC_bGFs">LinkedIn post</a>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <!-- 02: BrightPath Career Studio -->
+              <a
+                class="project-image-link"
+                href="https://rajeshm100.github.io/SWYNEX-Responsive-Landing-Page/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open BrightPath Career Studio live demo (opens in a new tab)"
+              >
+                <img
+                  class="project-image"
+                  src="images/brightpath.jpg"
+                  alt="BrightPath Career Studio landing page"
+                  loading="lazy"
+                />
+              </a>
+              <h3>BrightPath Career Studio</h3>
+              <p>
+                A responsive landing page built for Task 1 of my frontend
+                developer internship at SWYNEX Technologies.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://rajeshm100.github.io/SWYNEX-Responsive-Landing-Page/"
+                  >Live demo</a
+                >
+                <a
+                  href="https://github.com/rajeshm100/SWYNEX-Responsive-Landing-Page"
+                  >GitHub</a
+                >
+                <a href="https://lnkd.in/p/d3XFFgdf">LinkedIn post</a>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <!-- 03: RupeeTracker -->
+              <a
+                class="project-image-link"
+                href="https://rajeshm100.github.io/SWYNEX-Expense-Tracker-Web-App/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open RupeeTracker live demo (opens in a new tab)"
+              >
+                <img
+                  class="project-image"
+                  src="images/rupeetracker.jpg"
+                  alt="RupeeTracker expense and budget dashboard"
+                  loading="lazy"
+                />
+              </a>
+              <h3>RupeeTracker</h3>
+              <p>
+                An accessible expense and budget tracker for Indian rupees. It
+                runs in the browser and stores financial data locally. Built for
+                SWYNEX internship Task 2.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://rajeshm100.github.io/SWYNEX-Expense-Tracker-Web-App/"
+                  >Live demo</a
+                >
+                <a
+                  href="https://github.com/rajeshm100/SWYNEX-Expense-Tracker-Web-App"
+                  >GitHub</a
+                >
+                <a href="https://lnkd.in/p/dui-7uee">LinkedIn post</a>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <!-- 04: Indian University Finder -->
+              <a
+                class="project-image-link"
+                href="https://rajeshm100.github.io/SWYNEX-API-Integration/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Indian University Finder live demo (opens in a new tab)"
+              >
+                <img
+                  class="project-image"
+                  src="images/university-finder.jpg"
+                  alt="Indian University Finder search interface"
+                  loading="lazy"
+                />
+              </a>
+
+              <h3>Indian University Finder</h3>
+              <p>
+                An API-powered university finder with name and state filters,
+                built for SWYNEX internship Task 3.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://rajeshm100.github.io/SWYNEX-API-Integration/"
+                  >Live demo</a
+                >
+                <a href="https://github.com/rajeshm100/SWYNEX-API-Integration"
+                  >GitHub</a
+                >
+                <a href="https://lnkd.in/p/d_nqAAYU">LinkedIn post</a>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <!-- 05: Nagrik Saathi -->
+              <a
+                class="project-image-link"
+                href="https://rajeshm100.github.io/SWYNEX-Production-Frontend-Project/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open Nagrik Saathi live demo (opens in a new tab)"
+              >
+                <img
+                  class="project-image"
+                  src="images/nagrik-saathi.jpg"
+                  alt="Nagrik Saathi everyday tools page"
+                  loading="lazy"
+                />
+              </a>
+
+              <h3>Nagrik Saathi</h3>
+              <p>
+                A collection of everyday tools for India, including PIN code and
+                IFSC lookups, weather, and currency conversion. Built for SWYNEX
+                internship Task 4.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://rajeshm100.github.io/SWYNEX-Production-Frontend-Project/"
+                  >Live demo</a
+                >
+                <a
+                  href="https://github.com/rajeshm100/SWYNEX-Production-Frontend-Project"
+                  >GitHub</a
+                >
+                <a href="https://lnkd.in/p/etYa9edW">LinkedIn post</a>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <!-- 06: GharBhojan -->
+              <a
+                class="project-image-link"
+                href="https://rajeshm100.github.io/AUSPIFY-TASK1-LANDING-PAGE/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open GharBhojan live demo (opens in a new tab)"
+              >
+                <img
+                  class="project-image"
+                  src="images/gharbhojan.jpg"
+                  alt="GharBhojan tiffin service landing page"
+                  loading="lazy"
+                />
+              </a>
+
+              <h3>GharBhojan</h3>
+              <p>
+                A responsive landing page introducing a homestyle tiffin service
+                and explaining how to order. Built for AUSPIFY internship Task
+                1.
+              </p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://rajeshm100.github.io/AUSPIFY-TASK1-LANDING-PAGE/"
+                  >Live demo</a
+                >
+                <a
+                  href="https://github.com/rajeshm100/AUSPIFY-TASK1-LANDING-PAGE"
+                  >GitHub</a
+                >
+                <a href="https://lnkd.in/p/dJDAmq7S">LinkedIn post</a>
+              </div>
+            </article>
+
+            <article class="card project-card">
+              <!-- 07: WordPress Demo Sites -->
+              <a
+                class="project-image-link"
+                href="https://samplesite1.infinityfreeapp.com/demo-sites/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open WordPress Demo Sites (opens in a new tab)"
+              >
+                <img
+                  class="project-image"
+                  src="images/wordpress-demos.jpg"
+                  alt="Collection of WordPress demo websites"
+                  loading="lazy"
+                />
+              </a>
+
+              <h3>WordPress Demo Sites</h3>
+              <p>
+                A collection of sample websites created to demonstrate my
+                WordPress design skills.
+              </p>
+              <div class="tags">
+                <span>WordPress</span><span>HTML</span><span>CSS</span
+                ><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://samplesite1.infinityfreeapp.com/demo-sites/"
+                  >View demo sites</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section-soft">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">Say hello</p>
+            <h2>Let's connect.</h2>
+            <p>Have a project idea or feedback? Leave a message below.</p>
+            <p class="form-note">
+              This demo validates your message but does not send it.
+            </p>
+          </div>
+
+          <form id="contact-form" class="card contact-form" novalidate>
+            <label for="name">Name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+            />
+
+            <label for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+            />
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button class="button" type="submit">Submit message</button>
+            <p
+              id="form-feedback"
+              class="form-feedback"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
       <div class="container">
-        <p class="eyebrow">What I do</p>
-        <h2>Skills &amp; achievements</h2>
-        <p class="section-intro">The tools I use and the progress I'm making.</p>
-
-        <div class="skills-grid">
-          <article class="card">
-            <h3>Core skills</h3>
-            <div class="tags">
-              <span>HTML</span><span>CSS</span>
-              <span>JavaScript</span><span>WordPress</span>
-            </div>
-            <p>Creating responsive layouts and adding practical interactions.</p>
-          </article>
-
-          <article class="card">
-            <h3>Learning milestones</h3>
-            <ul class="achievement-list">
-              <li>Building frontend projects during my AUSPIFY Technologies internship.</li>
-              <li>Practicing responsive design for phones, tablets, and desktops.</li>
-              <li>Exploring reusable layouts and accessible HTML.</li>
-            </ul>
-          </article>
-        </div>
+        <p>&copy; <span id="year"></span> Rajesh. Built with care.</p>
       </div>
-    </section>
+    </footer>
 
-    <section id="projects" class="section">
-      <div class="container">
-        <p class="eyebrow">Selected work</p>
-        <h2>Projects</h2>
-        <p class="section-intro">
-          Sample projects that represent the kind of work I'm learning to build.
-        </p>
-
-        <div class="project-grid">
-          <article class="card project-card">
-            <div class="project-icon" aria-hidden="true">01</div>
-            <h3>Local Café Website</h3>
-            <p>A responsive café landing page with a menu and opening hours.</p>
-            <div class="tags"><span>HTML</span><span>CSS</span></div>
-          </article>
-
-          <article class="card project-card">
-            <div class="project-icon" aria-hidden="true">02</div>
-            <h3>Daily Task List</h3>
-            <p>A simple interface for adding and completing everyday tasks.</p>
-            <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-          </article>
-
-          <article class="card project-card">
-            <div class="project-icon" aria-hidden="true">03</div>
-            <h3>Small Business Site</h3>
-            <p>A sample WordPress website for showcasing services and contact details.</p>
-            <div class="tags"><span>WordPress</span><span>CSS</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-soft">
-      <div class="container contact-grid">
-        <div>
-          <p class="eyebrow">Say hello</p>
-          <h2>Let's connect.</h2>
-          <p>Have a project idea or feedback? Leave a message below.</p>
-          <p class="form-note">This demo validates your message but does not send it.</p>
-        </div>
-
-        <form id="contact-form" class="card contact-form" novalidate>
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" autocomplete="name" required>
-
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-
-          <button class="button" type="submit">Submit message</button>
-          <p id="form-feedback" class="form-feedback" role="status"
-            aria-live="polite"></p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <p>&copy; <span id="year"></span> Rajesh. Built with care.</p>
-    </div>
-  </footer>
-
-  <a href="#home" class="back-to-top" hidden>Back to top &uarr;</a>
-</body>
+    <a href="#home" class="back-to-top" hidden>Back to top &uarr;</a>
+  </body>
 </html>
