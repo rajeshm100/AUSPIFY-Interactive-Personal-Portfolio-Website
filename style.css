@@ -5,6 +5,9 @@
   --accent-dark: #3042a5;
   --soft: #f4f6fc;
   --white: #fff;
+  --surface:  #f1f5f9;
+  --hero-bg: #cfe4fa;
+  --section-soft-bg: #e3f2fd;
   --border: #dce2ef;
   --radius: 16px;
 }
@@ -19,7 +22,8 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  background: var(--white);
+  background: var(--surface);
+
   font-family:
     system-ui,
     -apple-system,
@@ -64,7 +68,7 @@ p {
   padding: 88px 0;
 }
 .section-soft {
-  background: var(--soft);
+  background: var(--section-soft-bg);
 }
 section[id] {
   scroll-margin-top: 80px;
@@ -141,11 +145,15 @@ h3 {
 }
 
 .hero {
-  padding: 110px 0;
-  background: linear-gradient(135deg, #f7f8ff, #eef3ff);
+  padding: 96px 0;
+  background: var(--hero-bg);
 }
 
 .hero-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 320px);
+  align-items: center;
+  gap: 3rem;
   animation: appear 0.7s ease-out both;
 }
 .hero h1 {
@@ -254,6 +262,9 @@ h3 {
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 14px rgba(24, 36, 58, 0.05);
   transition:
     transform 0.2s,
     box-shadow 0.2s;
@@ -294,11 +305,6 @@ h3 {
 .project-image-link:focus-visible {
   outline: 3px solid var(--accent-dark, #2563eb);
   outline-offset: 4px;
-}
-
-.project-card {
-  display: flex;
-  flex-direction: column;
 }
 
 .project-links {
@@ -398,21 +404,11 @@ h3 {
   display: none;
 }
 
-.hero-content {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(200px, 320px);
-  align-items: center;
-  gap: 3rem;
-}
-
 .hero-photo img {
   display: block;
   width: 100%;
   height: auto;
   filter: drop-shadow(0 12px 14px rgba(30, 45, 80, 0.18));
-  transition:
-    filter 0.3s ease,
-    transform 0.3s ease;
 }
 
 @media (max-width: 700px) {
@@ -514,6 +510,7 @@ a[href="mailto:rajesh2030.m@gmail.com"]:focus-visible {
   html {
     scroll-behavior: auto;
   }
+
   *,
   *::before,
   *::after {
@@ -525,23 +522,10 @@ a[href="mailto:rajesh2030.m@gmail.com"]:focus-visible {
     transition: none;
   }
 
-  .project-image-link:hover .project-image {
-    transform: none;
-  }
-}
-@media (hover: hover) {
-  .hero-photo:hover img {
-    filter: drop-shadow(0 16px 18px rgba(30, 45, 80, 0.25));
-    transform: translateY(-4px);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .hero-photo img {
-    transition: none;
-  }
-
-  .hero-photo:hover img {
+  .project-image-link:hover .project-image,
+  .button:hover,
+  .project-card:hover,
+  .back-to-top:hover {
     transform: none;
   }
 }
