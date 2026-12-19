@@ -12,6 +12,12 @@ menuButton.addEventListener("click", () => {
   menuButton.setAttribute("aria-expanded", String(isOpen));
 });
 
+window.addEventListener("resize", () => {
+  if (window.innerWidth > 700 && navigation.classList.contains("open")) {
+    closeMenu();
+  }
+});
+
 navigation.addEventListener("click", (event) => {
   if (event.target.closest("a")) closeMenu();
 });
@@ -26,6 +32,11 @@ document.addEventListener("keydown", (event) => {
 // Validate the contact form and show feedback.
 const form = document.querySelector("#contact-form");
 const feedback = document.querySelector("#form-feedback");
+
+function clearFormFeedback() {
+  feedback.textContent = "";
+  feedback.className = "form-feedback";
+}
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -48,8 +59,10 @@ form.addEventListener("submit", (event) => {
   feedback.className = "form-feedback success";
   feedback.textContent =
     "Your message looks good! This demo does not send messages.";
-  form.reset();
 });
+
+form.addEventListener("input", clearFormFeedback);
+form.addEventListener("reset", clearFormFeedback);
 
 // Show the floating link after scrolling down.
 const backToTop = document.querySelector(".back-to-top");

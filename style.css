@@ -269,7 +269,6 @@ h3 {
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: top;
-  margin-bottom: 1.5rem;
   border: 1px solid var(--border);
   border-radius: 10px;
   background: var(--soft);
@@ -277,6 +276,7 @@ h3 {
 
 .project-image-link {
   display: block;
+  margin-bottom: 1.5rem;
   border-radius: 10px;
 }
 
@@ -359,7 +359,11 @@ h3 {
 .form-feedback.success {
   color: #176b45;
 }
-
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
 .site-footer {
   padding: 24px 0;
   background: var(--ink);
@@ -394,6 +398,52 @@ h3 {
   display: none;
 }
 
+.hero-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 320px);
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 12px 14px rgba(30, 45, 80, 0.18));
+  transition:
+    filter 0.3s ease,
+    transform 0.3s ease;
+}
+
+@media (max-width: 700px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .hero-photo {
+    width: min(280px, 100%);
+    margin: 0 auto;
+  }
+}
+
+a[href="mailto:rajesh2030.m@gmail.com"] {
+  color: var(--accent-dark, #3454b4);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+a[href="mailto:rajesh2030.m@gmail.com"]:hover {
+  text-decoration-thickness: 2px;
+}
+
+a[href="mailto:rajesh2030.m@gmail.com"]:focus-visible {
+  outline: 2px solid var(--accent-dark, #3454b4);
+  outline-offset: 3px;
+}
+
 @keyframes appear {
   from {
     opacity: 0;
@@ -404,7 +454,11 @@ h3 {
     transform: translateY(0);
   }
 }
-
+@media (max-width: 950px) {
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 @media (max-width: 700px) {
   .section {
     padding: 64px 0;
@@ -472,6 +526,22 @@ h3 {
   }
 
   .project-image-link:hover .project-image {
+    transform: none;
+  }
+}
+@media (hover: hover) {
+  .hero-photo:hover img {
+    filter: drop-shadow(0 16px 18px rgba(30, 45, 80, 0.25));
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo img {
+    transition: none;
+  }
+
+  .hero-photo:hover img {
     transform: none;
   }
 }

@@ -39,15 +39,21 @@
     <main>
       <section id="home" class="hero">
         <div class="container hero-content">
-          <p class="eyebrow">Hello, I'm Rajesh</p>
-          <h1>Building friendly experiences for the web.</h1>
-          <p class="hero-text">
-            I'm a beginner frontend developer learning to turn ideas into clean,
-            responsive websites.
-          </p>
-          <div class="hero-actions">
-            <a class="button" href="#projects">View my projects</a>
-            <a class="button button-outline" href="#contact">Get in touch</a>
+          <div class="hero-copy">
+            <p class="eyebrow">Hello, I'm Rajesh</p>
+            <h1>Building friendly experiences for the web.</h1>
+            <p class="hero-text">
+              I'm a frontend developer building responsive websites and
+              interactive web applications through hands-on projects.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#projects">View my projects</a>
+              <a class="button button-outline" href="#contact">Get in touch</a>
+            </div>
+          </div>
+
+          <div class="hero-photo">
+            <img src="images/rajesh.png" alt="Portrait of Rajesh" />
           </div>
         </div>
       </section>
@@ -56,18 +62,19 @@
         <div class="container about-grid">
           <div>
             <p class="eyebrow">A little about me</p>
-            <h2>Learning, creating, and improving.</h2>
+            <h2>Learning, building, and improving.</h2>
           </div>
           <div class="about-copy">
             <p>
-              I'm Rajesh, a frontend development intern at VELoop rewards,
-              Swynex Technologies and AUSPIFY Technologies. I enjoy building
-              accessible, responsive pages and exploring how design and code
-              work together.
+              I'm Rajesh, a frontend development intern at AUSPIFY Technologies.
+              I previously completed internships at VELoop Rewards and Swynex
+              Technologies. I enjoy turning ideas into responsive websites and
+              interactive web applications.
             </p>
             <p>
-              I'm developing my skills in WordPress, HTML, CSS, and JavaScript
-              through hands-on projects and everyday practice.
+              Through hands-on projects, I've built landing pages, an expense
+              tracker, and an API-powered university finder. I'm continuing to
+              develop my skills in frontend development and WordPress.
             </p>
           </div>
         </div>
@@ -78,33 +85,35 @@
           <p class="eyebrow">What I do</p>
           <h2>Skills &amp; achievements</h2>
           <p class="section-intro">
-            The tools I use and the progress I'm making.
+            The technologies and practical skills I use to build responsive
+            websites and interactive web applications.
           </p>
 
           <div class="skills-grid">
             <article class="card">
               <h3>Core skills</h3>
               <div class="tags">
-                <span>HTML</span><span>CSS</span> <span>JavaScript</span
-                ><span>WordPress</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>React.js</span>
+                <span>Bootstrap</span>
+                <span>WordPress</span>
               </div>
               <p>
-                Creating responsive layouts and adding practical interactions.
+                Building responsive interfaces and working with APIs and browser
+                localStorage.
               </p>
             </article>
 
             <article class="card">
               <h3>Learning milestones</h3>
               <ul class="achievement-list">
+                <li>Built frontend projects through internship experience.</li>
+                <li>Practiced responsive design and accessible interfaces.</li>
                 <li>
-                  Building frontend projects during my VELoop rewards, Swynex
-                  Technologies and AUSPIFY Technologies internships.
+                  Integrated an external API and used localStorage in projects.
                 </li>
-                <li>
-                  Practicing responsive design for phones, tablets, and
-                  desktops.
-                </li>
-                <li>Exploring reusable layouts and accessible HTML.</li>
               </ul>
             </article>
           </div>
@@ -386,9 +395,14 @@
           <div>
             <p class="eyebrow">Say hello</p>
             <h2>Let's connect.</h2>
-            <p>Have a project idea or feedback? Leave a message below.</p>
+            <p>Have a project idea or feedback?</p>
+            <p>
+              Email me directly at
+              <a href="mailto:rajesh2030.m@gmail.com">rajesh2030.m@gmail.com</a
+              >.
+            </p>
             <p class="form-note">
-              This demo validates your message but does not send it.
+              Or try the contact form demo. Messages are validated but not sent.
             </p>
           </div>
 
@@ -414,7 +428,13 @@
             <label for="message">Message</label>
             <textarea id="message" name="message" rows="5" required></textarea>
 
-            <button class="button" type="submit">Submit message</button>
+            <div class="form-actions">
+              <button class="button" type="submit">Submit message</button>
+              <button class="button button-outline" type="reset">
+                Clear form
+              </button>
+            </div>
+
             <p
               id="form-feedback"
               class="form-feedback"
