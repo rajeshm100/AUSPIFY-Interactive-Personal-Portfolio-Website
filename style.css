@@ -471,7 +471,7 @@ h3 {
     width: min(280px, 100%);
     margin: 0 auto;
   }
-   .skills-grid {
+  .skills-grid {
     grid-template-columns: 1fr;
   }
 
@@ -480,7 +480,7 @@ h3 {
     width: auto;
     justify-self: stretch;
   }
-
+}
 
 a[href="mailto:rajesh2030.m@gmail.com"] {
   color: var(--accent-dark, #3454b4);
