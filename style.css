@@ -5,7 +5,7 @@
   --accent-dark: #3042a5;
   --soft: #f4f6fc;
   --white: #fff;
-  --surface:  #f1f5f9;
+  --surface: #f1f5f9;
   --hero-bg: #cfe4fa;
   --section-soft-bg: #e3f2fd;
   --border: #dce2ef;
@@ -217,9 +217,13 @@ h3 {
   display: grid;
   gap: 20px;
 }
+/* Desktop: three cards in one row */
 .skills-grid {
-  grid-template-columns: repeat(2, 1fr);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
 }
+
 .project-grid {
   grid-template-columns: repeat(3, 1fr);
 }
@@ -411,6 +415,52 @@ h3 {
   filter: drop-shadow(0 12px 14px rgba(30, 45, 80, 0.18));
 }
 
+.certificate-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.certificate-link {
+  display: inline-block;
+  padding: 0.65rem 1rem;
+  border: 2px solid var(--accent-dark);
+  border-radius: 8px;
+  color: var(--accent-dark);
+  background: transparent;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.certificate-link:hover {
+  background: var(--accent-dark);
+  color: var(--white);
+}
+
+.certificate-link:focus-visible {
+  outline: 2px solid var(--accent-dark);
+  outline-offset: 4px;
+}
+
+/* Tablet: two columns */
+@media (max-width: 950px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .skills-grid > .card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc((100% - 1.5rem) / 2);
+    justify-self: center;
+  }
+}
+
+/* Mobile: one column */
 @media (max-width: 700px) {
   .hero-content {
     grid-template-columns: 1fr;
@@ -421,7 +471,16 @@ h3 {
     width: min(280px, 100%);
     margin: 0 auto;
   }
-}
+   .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid > .card:last-child:nth-child(odd) {
+    grid-column: auto;
+    width: auto;
+    justify-self: stretch;
+  }
+
 
 a[href="mailto:rajesh2030.m@gmail.com"] {
   color: var(--accent-dark, #3454b4);
