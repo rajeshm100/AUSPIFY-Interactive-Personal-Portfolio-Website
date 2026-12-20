@@ -16,7 +16,9 @@ A personal portfolio showcasing my frontend projects, skills, and internship exp
 
 ## Responsive Design
 
-The portfolio adjusts its layout for different viewport widths:
+The portfolio uses CSS Grid for its main sections and card layouts, and
+Flexbox for navigation, buttons, tags, and other aligned elements. Media
+queries adapt the layout for desktop, tablet, and mobile screens.
 
 - **Above 950px:** The skills cards display in three columns.
 - **950px and below:** Project cards and skills cards display in two
