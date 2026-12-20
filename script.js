@@ -43,16 +43,37 @@ form.addEventListener("submit", (event) => {
 
   const name = document.querySelector("#name");
   const email = document.querySelector("#email");
+  const phone = document.querySelector("#phone");
   const message = document.querySelector("#message");
 
-  if (!name.value.trim() || !email.validity.valid || !message.value.trim()) {
+  if (!name.value.trim() || !email.validity.valid) {
     feedback.className = "form-feedback error";
-    feedback.textContent =
-      "Please enter your name, a valid email, and a message.";
+    feedback.textContent = "Please enter your name and a valid email.";
 
     if (!name.value.trim()) name.focus();
-    else if (!email.validity.valid) email.focus();
-    else message.focus();
+    else email.focus();
+    return;
+  }
+
+  const phoneValue = phone.value.trim();
+  const phoneDigits = phoneValue.replace(/\D/g, "");
+  const phoneFormatValid = /^\+?[\d\s()-]+$/.test(phoneValue);
+
+  if (
+    phoneValue &&
+    (!phoneFormatValid || phoneDigits.length < 7 || phoneDigits.length > 15)
+  ) {
+    feedback.className = "form-feedback error";
+    feedback.textContent =
+      "Please enter a valid phone number with 7 to 15 digits, or leave it blank.";
+    phone.focus();
+    return;
+  }
+
+  if (!message.value.trim()) {
+    feedback.className = "form-feedback error";
+    feedback.textContent = "Please enter a message.";
+    message.focus();
     return;
   }
 
@@ -63,13 +84,6 @@ form.addEventListener("submit", (event) => {
 
 form.addEventListener("input", clearFormFeedback);
 form.addEventListener("reset", clearFormFeedback);
-
-// Show the floating link after scrolling down.
-const backToTop = document.querySelector(".back-to-top");
-
-function updateBackToTop() {
-  backToTop.hidden = window.scrollY < 300;
-}
 
 // Highlight the section currently near the top of the screen.
 const navLinks = document.querySelectorAll(".navigation a");
