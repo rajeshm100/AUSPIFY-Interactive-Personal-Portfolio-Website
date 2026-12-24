@@ -56,10 +56,14 @@ and transitions and disabling hover transforms.
 │   ├── university-finder.jpg
 │   ├── nagrik-saathi.jpg
 │   ├── gharbhojan.jpg
-│   └── wordpress-demos.jpg
+│   ├── wordpress-demos.jpg
+│   ├── todo-list.jpg
+│   ├── india-weather-dashboard.jpg
+│   ├── ecommerce-interface.jpg
+│   └── auspify-modern-web-app.jpg
 └── README.md
 ```
-
+ 
 ## Experience
 
 I’m currently a frontend development intern at AUSPIFY Technologies and have previously interned at VELoop Rewards and Swynex Technologies.
